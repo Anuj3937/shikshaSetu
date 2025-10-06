@@ -56,6 +56,8 @@
     "recharts": "^2.15.1",
     "tailwind-merge": "^3.0.1",
     "tailwindcss-animate": "^1.0.7",
+    "agora-react-uikit": "^1.2.0",
+    "agora-token": "^2.0.3",
     "zod": "^3.24.2"
   },
   "devDependencies": {

@@ -123,3 +123,14 @@ export type CommunityPost = {
     createdAt: Timestamp;
     authorProfile?: UserProfile;
 }
+
+export type Call = {
+  id: string;
+  channelName: string;
+  callerId: string;
+  receiverId: string;
+  status: 'ringing' | 'answered' | 'declined' | 'ended';
+  createdAt: Timestamp;
+  participants: string[];
+  callerProfile?: UserProfile;
+}
