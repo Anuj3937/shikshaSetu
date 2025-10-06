@@ -4,9 +4,9 @@
   "display": "standalone",
   "scope": "/",
   "start_url": "/",
-  "name": "UPSC Prep Portal",
-  "short_name": "UPSC Prep",
-  "description": "AI-powered learning and test preparation for UPSC aspirants.",
+  "name": "Siksha Setu",
+  "short_name": "Siksha Setu",
+  "description": "Learning platform for students and teachers",
   "icons": [
     {
       "src": "/icon-192x192.png",
